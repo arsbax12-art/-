@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:radial-gradient(ellipse at 50% 0,#14532d 0,#052e16 45%,#020f08 100%);color:#fff;min-height:100vh;overflow-x:hidden;font-family:system-ui,sans-serif}
+@keyframes fall{to{transform:translateY(105vh) translateX(30px)}}
+@keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
+.flake{position:fixed;top:-10px;color:#fff;pointer-events:none;animation:fall linear infinite;z-index:1}
+.bulb{animation:tw 1.6s ease-in-out infinite}
+.btn{background:linear-gradient(#ef4444,#b91c1c);border:1px solid #facc15;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;box-shadow:0 0 18px #ef444488}
+.inp{width:100%;background:#ffffff14;border:1px solid #facc1566;border-radius:.75rem;padding:.7rem 1rem;outline:none}
+.card{background:#052e16ee;border:1px solid #facc15aa;border-radius:1.25rem;padding:1.25rem;box-shadow:0 0 40px #facc1544}
